@@ -1,5 +1,15 @@
 # Changelog
 
+## [3.0.3](https://github.com/narnaud/clink-terminal/compare/v3.0.2...v3.0.3) (2027-01-02)
+
+
+### Other
+
+* **deps:** bump 3rdparty/clink-gizmos from `3d79bc5` to `48059b4` ([181fb01](https://github.com/narnaud/clink-terminal/commit/181fb013fec9e85f6ac2d5fda47f5ad841c52173))
+* **deps:** bump 3rdparty/clink-gizmos from `48059b4` to `a7e90cc` ([d3dbd7d](https://github.com/narnaud/clink-terminal/commit/d3dbd7dfebf7ba03a3f2856dca6830513c1c90fc))
+* **deps:** bump 3rdparty/clink-gizmos from `7f32464` to `900c18f` ([0e217ec](https://github.com/narnaud/clink-terminal/commit/0e217ec212af2a02d23a26b196e8b8c77cc5ba58))
+* **deps:** bump 3rdparty/clink-gizmos from `a7e90cc` to `7f32464` ([16bd34a](https://github.com/narnaud/clink-terminal/commit/16bd34a303e95d9d60050f28b7b28e1a2dc1b0f2))
+
 ## [3.0.2](https://github.com/narnaud/clink-terminal/compare/v3.0.1...v3.0.2) (2026-08-05)
 
 
